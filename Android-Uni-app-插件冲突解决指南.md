@@ -17,10 +17,14 @@
 > 如果是云直播0.0.1插件，请打开`nativeplugins/PLV-CloudUniPlugin/package.json`文件，找到ijkplayer依赖删除。（后续已更新为离线文件，直接删除文件即可）
 >
 > "dependencies": [
->     //省略
+> //....
+> 
 >    "com.github.bumptech.glide:okhttp3-integration:4.9.0",
+> 
 >    "tv.danmaku.ijk.media:ijkplayer-java:0.8.4",//<==删除该行
+> 
 >    "tv.danmaku.ijk.media:ijkplayer-exo:0.8.4",//<==删除该行
+> 
 >    "com.squareup.retrofit2:retrofit:2.4.0",
 > 	//..省略
 > ]
