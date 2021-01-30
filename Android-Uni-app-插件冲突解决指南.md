@@ -15,7 +15,7 @@
 ### 1.1 处理 Polyv 模块
 在插件市场中找到 Polyv 的插件，点击【下载 or 离线打包】，解压到 uni-app 应用的nativeplugins目录中，删除android/libs/下的 ijkplayer-xxx.jar 两个文件。
 
-> 如果是云直播0.0.1插件，请打开`nativeplugins/PLV-CloudUniPlugin/package.json`文件，找到ijkplayer依赖删除。（后续已更新为离线文件，直接删除文件即可）
+> 如果是云直播0.0.3以下插件，请打开`nativeplugins/PLV-CloudUniPlugin/package.json`文件，找到ijkplayer依赖删除。（后续已更新为离线文件，直接删除文件即可）
 >
 > "dependencies": [
 > //....
@@ -25,6 +25,8 @@
 >    "tv.danmaku.ijk.media:ijkplayer-java:0.8.4",//<==删除该行
 > 
 >    "tv.danmaku.ijk.media:ijkplayer-exo:0.8.4",//<==删除该行
+> 
+>    "com.github.ctiao:DanmakuFlameMaster:0.9.25",//<==SDK3.0可能还会云打包失败，需要把这行也删除
 > 
 >    "com.squareup.retrofit2:retrofit:2.4.0",
 > 	//..省略
