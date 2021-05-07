@@ -1,3 +1,7 @@
+# 重要更新：
+- 自云点播 0.1.0 起 Android端已经解决和VideoPlayer和Payment的云打包冲突问题。此外集成云点播v0.1.0+插件必须同时集成[Polyv播放器插件-Android](https://ext.dcloud.net.cn/plugin?id=4798)
+
+
 ## 前言
 
 > 1. 以下内容仅适用于Android 平台的uni-app插件集成问题
