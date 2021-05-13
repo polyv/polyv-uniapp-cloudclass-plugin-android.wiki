@@ -1,5 +1,8 @@
 # 重要更新：
 - 自云点播 0.1.0 起 Android端已经解决和VideoPlayer和Payment的云打包冲突问题。此外集成云点播v0.1.0+插件必须同时集成[Polyv播放器插件-Android](https://ext.dcloud.net.cn/plugin?id=4798)
+- 自云直播 0.1.0 起 Android端已经解决和VideoPlayer和Payment的云打包冲突问题。此外集成云点播v0.1.0+插件必须同时集成[Polyv播放器插件-Android]
+若单独使用云直播时，还需要另外绑定集成[Polyv弹幕库插件-Android插件](https://ext.dcloud.net.cn/plugin?id=4947)，缺少此插件将会运行失败。如果同时集成了官方的 VideoPlayer 则不需要集成Polyv弹幕库插件-Android，否则将云打包失败。
+
 
 
 ## 前言
@@ -7,7 +10,7 @@
 > 1. 以下内容仅适用于Android 平台的uni-app插件集成问题
 > 2. 本文基于uni-app SDK 3.0.5 测试撰写。
 
-目前已知Polyv提供的uni-app原生插件，会与官方的`VideoPlayer（视频播放）`、`Payment（支付-支付宝）`产生冲突，导致云打包失败。开发者如果必须同时集成，可以按以下解决方案，处理冲突问题。**为了避免SDK版本更新而解决方案过时，强烈建议开发者处理成功后，校验运行冲突的插件与Polyv插件是否使用正常。**
+~~目前已知Polyv提供的uni-app原生插件，会与官方的`VideoPlayer（视频播放）`、`Payment（支付-支付宝）`产生冲突，导致云打包失败。开发者如果必须同时集成，可以按以下解决方案，处理冲突问题。**为了避免SDK版本更新而解决方案过时，强烈建议开发者处理成功后，校验运行冲突的插件与Polyv插件是否使用正常。**~~
 
 ---
 
