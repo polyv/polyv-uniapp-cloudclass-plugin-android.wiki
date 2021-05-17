@@ -1,6 +1,6 @@
 # 重要更新：
 - 自云点播 0.1.0 起 Android端已经解决和VideoPlayer和Payment的云打包冲突问题。此外集成云点播v0.1.0+插件必须同时集成[Polyv播放器插件-Android](https://ext.dcloud.net.cn/plugin?id=4798)
-- 自云直播 0.1.0 起 Android端已经解决和VideoPlayer和Payment的云打包冲突问题。此外集成云点播v0.1.0+插件必须同时集成[Polyv播放器插件-Android]
+- 自云直播 0.1.0 起 Android端已经解决和VideoPlayer和Payment的云打包冲突问题。此外集成云直播v0.1.0+插件必须同时集成[Polyv播放器插件-Android](https://ext.dcloud.net.cn/plugin?id=4798)
 若单独使用云直播时，还需要另外绑定集成[Polyv弹幕库插件-Android插件](https://ext.dcloud.net.cn/plugin?id=4947)，缺少此插件将会运行失败。如果同时集成了官方的 VideoPlayer 则不需要集成Polyv弹幕库插件-Android，否则将云打包失败。
 
 
